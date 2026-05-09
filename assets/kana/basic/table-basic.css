@@ -172,3 +172,44 @@ button#btnPlay>div {
   background-repeat: no-repeat;
   background-position: right 0;
 }
+
+@media (max-width: 600px) {
+  body {
+    width: auto !important;
+    padding: 2px;
+    overflow-x: hidden;
+  }
+  table {
+    float: none !important;
+    margin: 0 auto 8px !important;
+    border-collapse: collapse;
+  }
+  td { width: auto; padding: 0; }
+  td { width: 60px !important; }
+  div.cellContainer { height: 28px; width: 36px; border-width: 2px; }
+  img.kanaImg { height: 22px; width: 22px; margin: 1px; }
+  div.sylR, div.sylH, div.sylK { font-size: 10px; height: 12px; right: 1px; bottom: 0; }
+  div#detailContainer {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 8px 0 0 0 !important;
+    border-width: 3px !important;
+    position: relative;
+  }
+  canvas#dtl1a { width: 100px; height: 100px; position: absolute; top: 0; left: 0; }
+  img#dtl1 { width: 100px !important; height: 100px !important; position: absolute !important; top: -2px !important; left: -2px !important; }
+  img#dtl2 { position: static !important; display: block; max-height: 60px !important; margin: 4px auto; }
+  img#dtl2+div { position: static !important; width: 30px !important; height: 30px !important; margin: 4px auto; }
+  img#dtl3 { width: 30px !important; height: 30px !important; }
+  div[style*="inline-block"] {
+    display: block !important;
+    margin: 8px 0 0 0 !important;
+  }
+  fieldset {
+    width: auto !important;
+    margin: 0 0 6px !important;
+    padding: 3px 8px 5px;
+    font-size: 13px;
+  }
+}

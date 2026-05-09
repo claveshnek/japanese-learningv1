@@ -261,6 +261,11 @@ body {
   background: #fff;
 }
 
+#kanaPage {
+  max-width: none;
+  padding: 8px;
+}
+
 /* === SCROLLBAR === */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--bg); }

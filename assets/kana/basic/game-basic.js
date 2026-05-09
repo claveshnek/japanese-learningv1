@@ -402,8 +402,15 @@ function fGenerateNewCard (cardType, kana) {  // Generate 1 new card, clear outw
   var newCard = document.createElement(cardType);
   newCard.style.position = 'absolute';
   var isMobile = window.innerWidth < 600;
-  newCard.style.left = isMobile ? Math.floor(Math.random()*(window.innerWidth-80))+'px' : Math.floor(Math.random()*350)+450+'px';
-  newCard.style.top = isMobile ? Math.floor(Math.random()*300)+350+'px' : Math.floor(Math.random()*570)+'px';
+  if (isMobile) {
+    var tbl = document.querySelector('table');
+    var tblBottom = tbl.offsetTop + tbl.offsetHeight + 10;
+    newCard.style.left = Math.floor(Math.random() * (window.innerWidth - 70)) + 'px';
+    newCard.style.top = Math.floor(Math.random() * 200 + tblBottom) + 'px';
+  } else {
+    newCard.style.left = Math.floor(Math.random()*350)+450+'px';
+    newCard.style.top = Math.floor(Math.random()*570)+'px';
+  }
   newCard.style.zIndex = Math.floor(Math.random()*1000);
   newCard.value = kana;
   newCard.addEventListener('mousedown',fDragStart);

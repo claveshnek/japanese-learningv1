@@ -4,6 +4,7 @@ body {
   user-select: none;
   touch-action: pan-y;
   overflow-x: hidden;
+  margin: 0;
 }
 
 /* -------------------------
@@ -14,15 +15,6 @@ table {
   float: left;
   cursor: default;
   margin: 0 50px 50px 0;
-}
-
-@media (max-width: 600px) {
-  body { padding: 5px 0 0 5px; }
-  table { transform: scale(0.55); transform-origin: top left; margin: 0 -150px 0 0; }
-  div.capR { width: 60px; height: 50px; font-size: 36px; padding-top: 10px; border-width: 2px; }
-  img.capH, img.capK { width: 70px; height: 70px; border-width: 2px; }
-  div.capS { width: 50px; height: 50px; border-width: 2px; }
-  fieldset { width: auto; max-width: 90vw; font-size: 14px; }
 }
 
 th {
@@ -120,10 +112,10 @@ span.addInf {
 /* -------------------------
 /   Cards
 --------------------------*/
-div.capR {          /* cap - Card Arrearance */
+div.capR {
   width: 120px;
   height: 100px;
-  background-color: #FFFACD;  /*lemonchiffon;*/
+  background-color: #FFFACD;
   font-family: Arial, sans-serif;
   font-size: 72px;
   color: sienna;
@@ -148,7 +140,7 @@ img.capH {
 img.capK {
   width: 160px;
   height: 160px;
-  background-color: #FFFFF0; /*ivory*/
+  background-color: #FFFFF0;
   border: 3px solid blue;
   touch-action: none;
   -webkit-user-select: none;
@@ -161,4 +153,78 @@ div.capS {
   border: 3px solid purple;
   touch-action: none;
   -webkit-user-select: none;
+}
+
+/* -------------------------
+/   Mobile
+--------------------------*/
+@media (max-width: 600px) {
+  body {
+    padding: 2px;
+    position: relative;
+  }
+
+  table {
+    float: none;
+    margin: 0 auto 8px;
+    border-collapse: collapse;
+  }
+
+  td {
+    width: auto;
+    padding: 0;
+  }
+
+  div.cellContainer {
+    height: 28px;
+    width: 52px;
+    border-width: 3px;
+  }
+
+  div.sylR, div.sylH, div.sylK {
+    font-size: 11px;
+    height: 13px;
+    right: 2px;
+    bottom: 0;
+  }
+
+  div.bigR, div.bigH, div.bigK {
+    font-size: 20px;
+    padding: 0 2px;
+  }
+
+  fieldset {
+    width: auto;
+    margin: 0 0 6px;
+    padding: 3px 8px 5px;
+    font-size: 13px;
+    clear: both;
+  }
+
+  #buttonStart {
+    margin: 6px auto !important;
+    display: block !important;
+    font-size: 16px;
+    padding: 8px 24px;
+  }
+
+  div.capR {
+    width: 55px;
+    height: 44px;
+    font-size: 30px;
+    padding-top: 6px;
+    border-width: 2px;
+  }
+
+  img.capH, img.capK {
+    width: 55px;
+    height: 55px;
+    border-width: 2px;
+  }
+
+  div.capS {
+    width: 44px;
+    height: 44px;
+    border-width: 2px;
+  }
 }

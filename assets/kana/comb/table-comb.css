@@ -155,3 +155,31 @@ button#btnPlay>div {
   background-repeat: no-repeat;
   background-position: right 0;
 }
+
+@media (max-width: 600px) {
+  body {
+    width: auto !important;
+    padding: 2px;
+    overflow-x: hidden;
+  }
+  table {
+    float: none !important;
+    margin: 0 auto 8px !important;
+    border-collapse: collapse;
+  }
+  td { width: auto; padding: 0; }
+  div.cellContainer { height: 28px; width: 52px; border-width: 3px; }
+  div.sylR, div.sylH, div.sylK { font-size: 10px; height: 12px; right: 1px; bottom: 0; }
+  div.bigH, div.bigK { font-size: 16px; height: auto; width: auto; margin: 0 2px; }
+  div.bigH::first-letter, div.bigK::first-letter { font-size: 20px; }
+  div[style*="inline-block"] {
+    display: block !important;
+    margin: 8px 0 0 0 !important;
+  }
+  fieldset {
+    width: auto !important;
+    margin: 0 0 6px !important;
+    padding: 3px 8px 5px;
+    font-size: 13px;
+  }
+}
