@@ -81,7 +81,15 @@
 
 <!-- KANA PAGE -->
 <div id="kanaPage" class="page">
-  <iframe class="kana-frame" src="assets/kana/index-ru.html"></iframe>
+  <div class="kana-tabs">
+    <button class="kana-tab active" onclick="switchKana(this, 'assets/kana/basic/table-basic.html')">таблица</button>
+    <button class="kana-tab" onclick="switchKana(this, 'assets/kana/tenten/table-tenten.html')">дакутэн</button>
+    <button class="kana-tab" onclick="switchKana(this, 'assets/kana/comb/table-comb.html')">диграфы</button>
+    <button class="kana-tab" onclick="switchKana(this, 'assets/kana/basic/game-basic.html')">игра</button>
+    <button class="kana-tab" onclick="switchKana(this, 'assets/kana/tenten/game-tenten.html')">игра-дакутэн</button>
+    <button class="kana-tab" onclick="switchKana(this, 'assets/kana/comb/game-comb.html')">игра-диграфы</button>
+  </div>
+  <iframe class="kana-frame" id="kanaFrame" src="assets/kana/basic/table-basic.html"></iframe>
 </div>
 
 <!-- ABOUT PAGE -->
@@ -111,6 +119,11 @@
 
 <script src="js/app.js"></script>
 <script>
+function switchKana(btn, url) {
+  document.getElementById('kanaFrame').src = url;
+  document.querySelectorAll('.kana-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
 function filterList(query) {
   query = query.toLowerCase();
   document.querySelectorAll('.dialogue-card').forEach(card => {

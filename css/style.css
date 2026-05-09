@@ -235,9 +235,27 @@ body {
 }
 
 /* === KANA PAGE === */
+.kana-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+.kana-tab {
+  padding: 6px 12px;
+  border: 2px solid var(--bg3);
+  background: none;
+  color: var(--text2);
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: .2s;
+}
+.kana-tab:hover { border-color: var(--accent); color: var(--text); }
+.kana-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
 .kana-frame {
   width: 100%;
-  height: calc(100vh - 70px);
+  height: calc(100vh - 120px);
   border: none;
   border-radius: var(--radius);
   background: #fff;
